@@ -3,7 +3,7 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "io.github.rsmjd.minigames",
+      "package_name": "io.github.rsmjd.minijogos",
       "sha256_cert_fingerprints": [
         "5B:2D:9D:51:97:3B:37:A1:3B:83:E9:68:A6:33:57:A5:0F:A5:70:F7:85:69:AF:AB:DA:2F:18:2F:C5:0C:21:2C"
       ]
