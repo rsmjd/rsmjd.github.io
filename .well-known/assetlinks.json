@@ -5,7 +5,9 @@
       "namespace": "android_app",
       "package_name": "io.github.rsmjd.minijogos",
       "sha256_cert_fingerprints": [
-        "B3:72:F2:6B:FD:DD:C3:34:C4:E8:0B:44:A0:84:81:C9:12:4C:26:EE:20:EF:94:FB:91:56:89:95:CD:7C:64:12"
+        "B3:72:F2:6B:FD:DD:C3:34:C4:E8:0B:44:A0:84:81:C9:12:4C:26:EE:20:EF:94:FB:91:56:89:95:CD:7C:64:12",
+        "06:63:2C:DA:28:F2:4D:C7:23:27:BC:8C:13:FC:5C:90:CA:BE:1A:FF:9B:A5:8A:51:FB:83:D8:F5:84:CD:75:36",
+        "EA:91:DD:66:53:5F:82:84:42:E4:03:60:B7:3D:8B:AB:90:8F:B0:F2:56:85:24:C3:3F:B0:7C:37:60:BC:79:FC"
       ]
     }
   }
